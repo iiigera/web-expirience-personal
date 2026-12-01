@@ -53,5 +53,15 @@ span.addEventListener ('mouseenter' , () => {
   })
 
 })
+const pic = document.querySelector('.intro_img img');
+const gifs = ['img/intro_gif_1.gif', 'img/intro_gif_2.gif', 'img/intro_gif_3.gif', 'img/intro_gif_4.gif']
+let index = 0;
 
-console.log(window)
+
+pic.addEventListener ('click', function () { 
+  index = index + 1;
+  if (index === gifs.length) {
+    index = 0;
+  }   
+   pic.src = gifs [index];
+})
