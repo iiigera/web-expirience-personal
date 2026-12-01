@@ -1,23 +1,21 @@
-document.addEventListener('DOMContentLoaded', () => {
+document.addEventListener('DOMContentLoaded', function () {
   const sections = document.querySelectorAll('.age-section');
 
-  sections.forEach((section) => {
+  sections.forEach(function (section) {
     const btn = section.querySelector('.age_btn');
     const img = btn ? btn.querySelector('img') : null;
     const cardsContainer = section.querySelector('.cards') || section.querySelector('.grid');
 
-    if (!btn || !img || !cardsContainer) return;
-
-    btn.addEventListener('click', () => {
+    btn.addEventListener('click', function () {
       const isHidden = cardsContainer.classList.toggle('hidden');
 
-      if (isHidden) {
-        img.src = 'img/plus-button.svg';
-        img.alt = 'Развернуть';
-      } else {
-        img.src = 'img/minus-button.svg';
-        img.alt = 'Свернуть';
-      }
+     /* if (isHidden) {
+       img.src = 'img/plus-button.svg';}
+       else {
+       img.src = 'img/minus-button.svg';} */
+
+      img.src = (isHidden)?'img/plus-button.svg':'img/minus-button.svg';
+
     });
   });
 });
