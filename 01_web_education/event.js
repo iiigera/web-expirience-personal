@@ -52,9 +52,11 @@ span.addEventListener ('mouseenter' , () => {
 
 })
 const pic = document.querySelector('.intro_img img');
-const gifs = ['img/intro_gif_1.gif', 'img/intro_gif_2.gif', 'img/intro_gif_3.gif', 'img/intro_gif_4.gif']
+const gifs = ['img/intro_img.svg','img/intro_gif_1.gif', 'img/intro_gif_2.gif', 'img/intro_gif_3.gif', 'img/intro_gif_4.gif']
 let index = 0;
-
+const borders = ['none', '50px solid red', '50px solid blue', '50px solid green', '50px solid orange']
+const widths = ['', '300px', '300px', '300px', '300px']
+const heights = ['', '300px', '300px', '300px', '300px']
 
 pic.addEventListener ('click', function () { 
   index = index + 1;
@@ -62,4 +64,8 @@ pic.addEventListener ('click', function () {
     index = 0;
   }   
    pic.src = gifs [index];
+   pic.style.border = borders [index];
+   pic.style.width = widths [index];
+   pic.style.height = heights [index];
 })
+
